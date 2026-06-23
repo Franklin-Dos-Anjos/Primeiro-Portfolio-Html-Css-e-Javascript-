@@ -1,0 +1,328 @@
+/*==========================================================*/
+/* Reset básico usando o "*" para englobar o projeto todo. */
+/*========================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/*=============================================*/
+/* Corpo da página a parte de " tras " do main*/
+/*===========================================*/
+
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+/*================================================*/
+/* A parte que vai ser a cor do menu de navegação*/
+/*==============================================*/
+
+header{
+    background-color:#222;
+    padding:15px;
+}
+
+/*==============================*/
+/* Menu para criar a navegação */
+/*============================*/
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+/*=====================*/
+/*Cor do texto do menu*/
+/*===================*/
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+/*========================================================*/
+/*Cor do texto do menu de navegação quando passar o mouse*/
+/*======================================================*/
+
+nav a:hover{
+    color:#3ae0e0;
+}
+
+
+/*=================================================================*/
+/* Conteúdo da main do site ( caixa clara principal centralizada) */
+/*===============================================================*/
+
+main{
+    max-width:900px;
+    margin:40px auto;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+p{
+    margin-bottom:15px;
+}
+
+/*======================*/
+/* Parte do Formulário */
+/*====================*/
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input,
+textarea{
+    margin-bottom:15px;
+    padding:10px;
+}
+
+/*=========================*/
+/*Parte dos botões do site*/
+/*=======================*/
+
+button{
+    border-radius:25px;
+    background:#000000;
+    color:white;
+    border:none;
+    padding:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#5e5d5d;
+}
+
+.botao-sobre{
+    display: flex;
+    justify-content: flex-end; 
+}
+
+.botao-formacao {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.botao-contato {
+    display: flex;
+    justify-content: center;
+    
+}
+
+.botao-port{
+    display: flex;
+    justify-content: center;
+}
+
+/*===================================*/
+/* Parte dos ajustes do Tema escuro */
+/*=================================*/
+
+.dark-mode{
+    background-color:#121212;
+    color:white;
+}
+
+.dark-mode main{
+    background:#222;
+}
+
+.dark-mode header{
+    background:#000;
+}
+
+.dark-mode nav a:hover{
+    color:#3ae0e0;
+}
+
+.dark-mode .texto-lado-foto p{
+    color:rgb(255, 255, 255);
+    
+}
+
+.dark-mode .texto-lado-foto{
+    background-color:#505050;
+    
+}
+
+.dark-mode .foto-perfil{
+    border:5px solid #ffffff;
+}
+
+.dark-mode .titulo-sobre{
+border-bottom: 2px solid #ffffff;
+}
+
+.dark-mode button{
+    background:#ffffff;
+    color:#000000;
+}
+
+.dark-mode .titulo-portfolio{
+
+    border-bottom: 2px solid #ffffff;
+}
+
+
+.dark-mode .paragrafo-eng{
+    border-bottom: 2px solid #ffffff;
+}
+
+.dark-mode .titulo-formacao{
+    border-bottom: 2px solid #ffffff;
+}
+
+.dark-mode .titulo-contato{
+    border-bottom: 2px solid #ffffff;
+}
+
+.dark-mode .projetos-port a{
+    color: white;
+}
+
+.dark-mode ul li a{
+    color: white;
+}
+
+.dark-mode .item{
+    background-color:#505050;
+}
+
+.dark-mode .paragrafo-port{
+color: white;
+
+}
+
+.dark-mode .container-portfolio{
+    background-color:#505050;
+}
+
+/*=======================================================================*/
+/* Parte dos ajustes estéticos e de local onde o texto e foto vai ficar */
+/*=====================================================================*/
+
+.foto-perfil{
+    border:5px solid #313131;
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    margin-bottom:20px;
+}
+.foto{
+    display:flex;
+    align-items:flex-start;
+    gap:30px;
+}
+
+.texto-lado-foto{
+    text-align:justify;
+     background-color:#f4f4f4;
+     border-radius:10px;
+     padding:20px;
+    flex:1;
+}
+
+.titulo-sobre{
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #0c0c0c;
+    padding-bottom: 10px;
+   
+}
+
+.titulo-formacao{
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 5px;
+    border-bottom: 2px solid #0c0c0c;
+    padding-bottom: 10px;
+}
+
+.titulo-academica{
+    text-align: left;
+    font-size: 30px;
+     margin-bottom: 5px;
+}
+
+.titulo-portfolio{
+text-align: center;
+    font-size: 45px;
+    margin-bottom: 5px;
+    border-bottom: 2px solid #0c0c0c;
+}
+
+.paragrafo-eng{
+     border-bottom: 2px solid #0c0c0c;
+      margin-bottom: 5px;
+}
+
+.container-formacao{
+    display: flex;
+    gap: 20px;
+}
+
+.container-portfolio{
+    display: flex;
+    gap: 20px;
+    background-color:#f4f4f4;
+     padding: 20px;  
+    border-radius: 10px;
+}
+
+.paragrafo-port{
+    text-align: left;
+    font-style: bold;
+     margin-bottom: 5px ;
+     font-weight: bold;
+}
+
+.projetos-port ul li a{
+
+        color: #000000;
+        text-align: justify;
+        margin-bottom: 5px ;
+        font-style: italic;
+        text-decoration: underline;
+    }
+
+.projetos-port ul li a:active {
+    color: #3ae0e0;
+}
+
+.item{
+    display: flex;
+     flex-direction: column;
+     align-items: center;
+    width: 50%;
+    height: 150px;
+        background-color: #f4f4f4;
+        padding: 20px;
+    border-radius: 10px;
+}
+
+.titulo-contato{
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #0c0c0c;
+    padding-bottom: 10px;
+}

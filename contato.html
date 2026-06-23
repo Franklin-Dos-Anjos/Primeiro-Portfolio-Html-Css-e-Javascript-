@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<title>Contato</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+<ul>
+<li><a href="index.html">Sobre Mim</a></li>
+<li><a href="formacao.html">Formação</a></li>
+<li><a href="portfolio.html">Portfólio</a></li>
+<li><a href="contato.html">Contato</a></li>
+</ul>
+</nav>
+
+</header>
+
+<main>
+
+<h1 class="titulo-contato">Contato</h1>
+
+<form id="formContato" onsubmit="validarFormulario(event)">
+
+<input
+type="text"
+id="nome"
+placeholder="Digite seu nome">
+
+<input
+type="email"
+id="email"
+placeholder="Digite seu e-mail">
+
+<textarea
+id="mensagem"
+rows="5"
+placeholder="Digite sua mensagem">
+</textarea>
+
+<button type="submit">
+Enviar
+</button>
+
+</form>
+<br>
+<div class="botao-contato">
+    <button onclick="trocarTema()">
+        Alternar Tema
+    </button>
+</div>
+
+</main>
+
+</body>
+</html>
